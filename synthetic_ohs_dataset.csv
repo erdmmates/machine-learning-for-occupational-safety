@@ -1,0 +1,501 @@
+Incident_ID,Department,Shift,Experience_Years,Working_Hours,Overtime_Hours,Safety_Training_Hours,Fatigue_Level,PPE_Usage,Workplace_Risk,Incident_Class
+I0001,Production,Day,23,9,1,2,3,Partial,High,Accident
+I0002,Office,Day,0,8,0,2,3,Full,Medium,Near miss
+I0003,Office,Day,14,11,3,4,3,Partial,Medium,Near miss
+I0004,Warehouse,Day,24,9,1,0,2,Full,Low,Near miss
+I0005,Maintenance,Day,23,10,2,12,4,Full,Low,Near miss
+I0006,Maintenance,Day,22,8,0,0,3,Partial,High,Near miss
+I0007,Warehouse,Day,12,9,1,8,2,Full,Low,Near miss
+I0008,Production,Day,17,12,4,2,3,Full,Medium,Near miss
+I0009,Warehouse,Night,24,8,0,2,3,Full,Low,Near miss
+I0010,Maintenance,Day,20,10,2,8,2,Partial,Medium,Near miss
+I0011,Warehouse,Day,23,11,3,12,3,Partial,Medium,Near miss
+I0012,Warehouse,Night,2,8,0,0,4,Full,Low,Near miss
+I0013,Production,Night,12,11,3,8,2,Partial,Low,Near miss
+I0014,Maintenance,Night,3,9,1,8,3,Full,Low,Near miss
+I0015,Maintenance,Day,16,8,0,16,2,Full,Low,Near miss
+I0016,Production,Night,15,8,0,0,4,Not used,High,Near miss
+I0017,Maintenance,Day,1,8,0,12,2,Full,Low,Near miss
+I0018,Warehouse,Day,21,10,2,12,3,Full,Medium,Near miss
+I0019,Warehouse,Day,22,9,1,8,4,Full,Medium,Near miss
+I0020,Warehouse,Day,10,8,0,12,2,Full,Medium,Accident
+I0021,Production,Day,2,8,0,4,3,Partial,Low,Accident
+I0022,Office,Day,25,10,2,8,3,Full,Low,Near miss
+I0023,Office,Night,14,12,4,0,3,Full,Medium,Near miss
+I0024,Production,Day,6,8,0,12,1,Full,Medium,Near miss
+I0025,Warehouse,Day,14,11,3,0,5,Partial,High,Near miss
+I0026,Warehouse,Day,13,10,2,8,4,Full,Medium,Accident
+I0027,Office,Day,12,9,1,8,2,Partial,High,Near miss
+I0028,Office,Day,6,9,1,2,4,Not used,Medium,Accident
+I0029,Maintenance,Day,1,11,3,8,2,Full,High,Accident
+I0030,Warehouse,Day,19,8,0,16,2,Partial,Medium,Near miss
+I0031,Warehouse,Day,19,8,0,8,1,Full,Low,Near miss
+I0032,Maintenance,Day,8,10,2,2,2,Partial,Low,Near miss
+I0033,Production,Day,14,11,3,12,4,Full,Low,Near miss
+I0034,Production,Day,11,9,1,2,2,Full,Medium,Near miss
+I0035,Production,Night,21,8,0,2,2,Partial,Low,Near miss
+I0036,Warehouse,Night,6,12,4,16,5,Partial,Medium,Accident
+I0037,Production,Day,20,10,2,4,4,Full,High,Accident
+I0038,Office,Night,17,8,0,0,3,Full,High,Near miss
+I0039,Production,Night,18,11,3,2,4,Full,High,Near miss
+I0040,Production,Night,6,12,4,2,4,Partial,Medium,Near miss
+I0041,Office,Day,7,8,0,2,2,Partial,Medium,Near miss
+I0042,Warehouse,Night,5,12,4,0,4,Full,Low,Near miss
+I0043,Warehouse,Night,11,9,1,2,3,Full,Low,Near miss
+I0044,Maintenance,Night,20,11,3,8,5,Partial,High,Accident
+I0045,Production,Day,8,8,0,12,3,Full,Medium,Near miss
+I0046,Maintenance,Night,19,11,3,0,4,Full,Medium,Near miss
+I0047,Office,Day,16,11,3,16,3,Partial,Medium,Accident
+I0048,Maintenance,Night,21,8,0,16,1,Not used,Medium,Near miss
+I0049,Maintenance,Night,22,9,1,12,4,Not used,Medium,Near miss
+I0050,Maintenance,Night,17,8,0,4,3,Full,Medium,Near miss
+I0051,Maintenance,Night,14,10,2,16,4,Not used,High,Accident
+I0052,Production,Night,16,12,4,16,5,Full,Low,Near miss
+I0053,Warehouse,Night,7,8,0,2,3,Full,High,Accident
+I0054,Office,Day,22,12,4,8,4,Full,Low,Near miss
+I0055,Production,Day,24,10,2,2,4,Full,Low,Near miss
+I0056,Production,Night,4,10,2,16,5,Full,Medium,Near miss
+I0057,Office,Night,17,10,2,2,3,Full,Low,Near miss
+I0058,Office,Day,8,10,2,0,2,Partial,Low,Near miss
+I0059,Production,Day,4,8,0,8,2,Full,Medium,Near miss
+I0060,Office,Day,6,10,2,8,2,Not used,Medium,Near miss
+I0061,Office,Night,0,9,1,4,3,Not used,Medium,Near miss
+I0062,Warehouse,Night,7,9,1,8,1,Full,Medium,Near miss
+I0063,Office,Day,14,8,0,12,1,Full,Medium,Near miss
+I0064,Office,Day,14,8,0,0,2,Full,Medium,Near miss
+I0065,Maintenance,Night,8,10,2,4,4,Partial,Low,Near miss
+I0066,Warehouse,Day,24,12,4,0,3,Partial,High,Accident
+I0067,Production,Day,7,8,0,8,2,Full,Medium,Near miss
+I0068,Warehouse,Day,24,8,0,4,1,Full,Low,Near miss
+I0069,Office,Night,22,8,0,0,1,Full,Medium,Near miss
+I0070,Production,Day,11,11,3,8,3,Partial,Low,Near miss
+I0071,Production,Night,15,8,0,8,4,Partial,Medium,Near miss
+I0072,Maintenance,Night,14,10,2,16,3,Full,Medium,Near miss
+I0073,Production,Night,14,8,0,8,2,Full,Medium,Near miss
+I0074,Office,Day,11,9,1,4,2,Full,Medium,Near miss
+I0075,Production,Day,2,8,0,16,1,Full,Medium,Near miss
+I0076,Office,Day,2,9,1,2,3,Full,Low,Near miss
+I0077,Maintenance,Night,17,11,3,4,3,Full,Medium,Near miss
+I0078,Maintenance,Day,3,12,4,2,4,Full,Medium,Near miss
+I0079,Warehouse,Day,6,12,4,8,4,Partial,Medium,Near miss
+I0080,Warehouse,Night,7,9,1,2,4,Full,Medium,Accident
+I0081,Production,Day,17,9,1,16,4,Partial,Low,Accident
+I0082,Maintenance,Night,15,10,2,4,3,Full,Low,Near miss
+I0083,Office,Day,2,10,2,8,4,Full,Low,Near miss
+I0084,Maintenance,Day,7,8,0,12,3,Partial,Medium,Near miss
+I0085,Warehouse,Night,14,10,2,4,5,Full,Medium,Near miss
+I0086,Production,Day,20,8,0,4,1,Partial,Low,Near miss
+I0087,Production,Day,0,10,2,8,3,Full,Low,Near miss
+I0088,Office,Day,21,8,0,4,1,Partial,Medium,Near miss
+I0089,Warehouse,Night,3,11,3,2,3,Partial,Low,Accident
+I0090,Maintenance,Night,14,8,0,8,1,Partial,Medium,Near miss
+I0091,Office,Night,2,11,3,0,5,Full,Low,Accident
+I0092,Production,Night,18,8,0,2,2,Full,Medium,Near miss
+I0093,Warehouse,Night,20,10,2,0,3,Full,Low,Near miss
+I0094,Office,Night,9,12,4,8,5,Partial,Medium,Accident
+I0095,Maintenance,Night,10,8,0,8,4,Full,High,Near miss
+I0096,Production,Day,16,9,1,12,1,Partial,Medium,Near miss
+I0097,Warehouse,Night,17,8,0,4,1,Full,High,Near miss
+I0098,Warehouse,Day,9,11,3,0,4,Full,Low,Near miss
+I0099,Production,Night,3,12,4,2,3,Full,Low,Near miss
+I0100,Office,Day,14,11,3,2,3,Full,High,Near miss
+I0101,Warehouse,Day,8,10,2,4,4,Partial,Low,Near miss
+I0102,Office,Day,14,11,3,8,3,Full,Medium,Near miss
+I0103,Office,Night,6,12,4,2,4,Partial,Low,Near miss
+I0104,Office,Night,21,12,4,2,4,Full,Low,Near miss
+I0105,Maintenance,Day,14,8,0,12,2,Full,High,Near miss
+I0106,Production,Night,25,9,1,4,3,Full,Medium,Near miss
+I0107,Maintenance,Night,10,12,4,16,5,Full,Medium,Accident
+I0108,Maintenance,Day,23,8,0,8,1,Not used,High,Near miss
+I0109,Production,Night,5,12,4,4,5,Partial,Low,Accident
+I0110,Warehouse,Day,16,10,2,12,3,Partial,Low,Near miss
+I0111,Office,Day,15,11,3,2,3,Full,Medium,Near miss
+I0112,Office,Night,21,11,3,2,5,Full,High,Near miss
+I0113,Maintenance,Night,22,9,1,8,3,Full,Medium,Near miss
+I0114,Maintenance,Night,22,9,1,0,3,Not used,Medium,Accident
+I0115,Production,Night,9,8,0,12,3,Full,Low,Near miss
+I0116,Warehouse,Day,20,12,4,0,3,Full,Medium,Near miss
+I0117,Warehouse,Day,9,9,1,16,2,Partial,High,Near miss
+I0118,Maintenance,Day,8,10,2,4,3,Partial,Medium,Accident
+I0119,Production,Day,24,8,0,16,2,Not used,High,Near miss
+I0120,Office,Day,8,11,3,0,1,Full,Medium,Near miss
+I0121,Office,Night,3,12,4,2,3,Not used,Medium,Near miss
+I0122,Production,Night,22,9,1,16,3,Full,Low,Near miss
+I0123,Maintenance,Night,3,8,0,2,3,Full,Medium,Near miss
+I0124,Office,Day,13,12,4,0,4,Partial,Medium,Near miss
+I0125,Maintenance,Day,22,9,1,2,1,Partial,Low,Near miss
+I0126,Maintenance,Day,12,9,1,2,3,Not used,High,Near miss
+I0127,Production,Day,20,12,4,12,4,Full,High,Near miss
+I0128,Warehouse,Day,24,11,3,2,3,Full,High,Near miss
+I0129,Warehouse,Day,8,8,0,2,1,Full,High,Near miss
+I0130,Maintenance,Day,18,9,1,0,2,Full,Low,Near miss
+I0131,Production,Day,15,10,2,4,3,Full,High,Accident
+I0132,Maintenance,Night,20,8,0,0,3,Not used,High,Accident
+I0133,Production,Night,22,10,2,0,4,Full,Low,Near miss
+I0134,Maintenance,Night,19,11,3,4,4,Full,Medium,Accident
+I0135,Production,Day,13,10,2,2,2,Full,Medium,Near miss
+I0136,Maintenance,Night,11,8,0,16,3,Not used,Low,Near miss
+I0137,Production,Night,3,12,4,16,4,Full,High,Near miss
+I0138,Production,Night,11,12,4,8,5,Partial,Medium,Near miss
+I0139,Maintenance,Night,3,11,3,12,4,Full,Low,Near miss
+I0140,Maintenance,Day,24,9,1,12,4,Full,Medium,Near miss
+I0141,Production,Night,0,8,0,4,2,Full,Low,Near miss
+I0142,Office,Day,4,12,4,16,3,Not used,Low,Near miss
+I0143,Office,Night,14,9,1,2,2,Partial,Medium,Accident
+I0144,Production,Day,5,11,3,0,4,Partial,Low,Near miss
+I0145,Office,Night,13,9,1,2,3,Full,Low,Near miss
+I0146,Office,Night,1,8,0,8,2,Not used,Low,Near miss
+I0147,Warehouse,Day,24,9,1,4,2,Partial,Low,Near miss
+I0148,Warehouse,Night,2,10,2,16,4,Full,Low,Near miss
+I0149,Maintenance,Night,18,10,2,16,3,Full,High,Near miss
+I0150,Office,Night,2,10,2,0,3,Full,Medium,Near miss
+I0151,Office,Night,23,9,1,2,3,Full,Low,Near miss
+I0152,Maintenance,Night,23,12,4,2,5,Full,Low,Near miss
+I0153,Warehouse,Day,5,12,4,8,3,Full,Medium,Near miss
+I0154,Maintenance,Night,4,10,2,0,4,Full,Medium,Near miss
+I0155,Production,Night,16,8,0,4,2,Full,Low,Near miss
+I0156,Production,Night,14,11,3,12,4,Not used,Medium,Accident
+I0157,Warehouse,Night,19,10,2,12,4,Full,High,Near miss
+I0158,Production,Day,1,8,0,16,2,Full,Medium,Near miss
+I0159,Warehouse,Night,11,9,1,8,2,Full,High,Near miss
+I0160,Production,Night,3,11,3,16,4,Full,Low,Near miss
+I0161,Warehouse,Night,2,11,3,16,4,Not used,Medium,Accident
+I0162,Production,Night,17,10,2,16,4,Partial,High,Near miss
+I0163,Production,Night,16,9,1,0,3,Full,High,Near miss
+I0164,Warehouse,Day,4,8,0,4,2,Partial,Low,Near miss
+I0165,Production,Night,24,11,3,2,4,Full,Medium,Near miss
+I0166,Warehouse,Night,1,10,2,4,3,Partial,Low,Near miss
+I0167,Maintenance,Night,7,11,3,2,3,Full,High,Near miss
+I0168,Office,Night,24,9,1,8,4,Full,Medium,Near miss
+I0169,Warehouse,Day,8,8,0,16,1,Not used,Medium,Near miss
+I0170,Production,Night,2,8,0,4,3,Full,Medium,Near miss
+I0171,Production,Day,14,9,1,0,2,Full,Medium,Near miss
+I0172,Warehouse,Day,10,8,0,16,2,Full,High,Near miss
+I0173,Maintenance,Night,22,8,0,16,2,Not used,Low,Near miss
+I0174,Warehouse,Night,3,9,1,2,3,Full,Low,Near miss
+I0175,Office,Day,3,10,2,12,2,Full,Medium,Near miss
+I0176,Production,Night,7,11,3,8,4,Full,Medium,Near miss
+I0177,Maintenance,Day,16,11,3,12,4,Full,High,Accident
+I0178,Office,Night,8,12,4,0,3,Full,Low,Near miss
+I0179,Production,Night,4,8,0,4,1,Full,High,Near miss
+I0180,Office,Day,25,8,0,0,2,Partial,High,Accident
+I0181,Warehouse,Day,25,8,0,0,2,Full,High,Near miss
+I0182,Production,Day,9,9,1,0,3,Partial,Medium,Accident
+I0183,Maintenance,Night,12,12,4,8,5,Not used,Medium,Accident
+I0184,Maintenance,Day,23,10,2,0,2,Full,High,Near miss
+I0185,Maintenance,Night,3,8,0,4,2,Full,Medium,Near miss
+I0186,Maintenance,Night,1,12,4,4,4,Full,Medium,Near miss
+I0187,Production,Day,21,12,4,8,3,Partial,High,Accident
+I0188,Office,Day,4,8,0,2,3,Partial,Medium,Near miss
+I0189,Production,Day,21,10,2,4,2,Full,Medium,Near miss
+I0190,Maintenance,Day,3,8,0,16,3,Full,Medium,Near miss
+I0191,Production,Night,24,9,1,16,1,Full,High,Near miss
+I0192,Production,Day,2,10,2,2,4,Partial,Medium,Accident
+I0193,Maintenance,Night,22,8,0,12,1,Partial,Medium,Near miss
+I0194,Warehouse,Night,16,8,0,0,2,Not used,High,Accident
+I0195,Office,Day,11,11,3,12,2,Full,Medium,Near miss
+I0196,Maintenance,Night,22,12,4,8,5,Full,High,Near miss
+I0197,Production,Day,10,12,4,0,3,Full,High,Near miss
+I0198,Warehouse,Day,13,11,3,0,4,Partial,Medium,Accident
+I0199,Warehouse,Night,22,8,0,4,4,Full,Low,Near miss
+I0200,Maintenance,Day,20,9,1,12,2,Full,Medium,Near miss
+I0201,Warehouse,Day,21,11,3,16,4,Not used,Low,Near miss
+I0202,Production,Day,20,11,3,4,3,Partial,High,Near miss
+I0203,Production,Night,20,11,3,4,4,Full,High,Near miss
+I0204,Office,Day,22,8,0,2,1,Full,Medium,Near miss
+I0205,Warehouse,Night,22,9,1,16,4,Full,High,Near miss
+I0206,Production,Night,7,10,2,0,3,Full,Low,Near miss
+I0207,Maintenance,Night,19,10,2,2,5,Partial,High,Near miss
+I0208,Warehouse,Day,15,11,3,8,3,Full,Medium,Accident
+I0209,Office,Night,7,8,0,12,2,Full,High,Near miss
+I0210,Office,Night,17,8,0,0,3,Full,High,Near miss
+I0211,Office,Night,1,10,2,0,3,Full,Low,Near miss
+I0212,Maintenance,Day,4,8,0,8,2,Full,High,Near miss
+I0213,Maintenance,Day,6,11,3,12,3,Full,Medium,Near miss
+I0214,Office,Day,19,11,3,2,3,Full,Medium,Near miss
+I0215,Maintenance,Night,16,11,3,12,3,Full,Low,Near miss
+I0216,Production,Night,18,9,1,16,3,Partial,Medium,Near miss
+I0217,Maintenance,Day,23,8,0,12,1,Partial,High,Near miss
+I0218,Warehouse,Day,18,12,4,0,4,Full,Medium,Near miss
+I0219,Office,Day,13,11,3,12,5,Partial,Low,Accident
+I0220,Warehouse,Night,21,10,2,12,3,Full,High,Near miss
+I0221,Maintenance,Night,21,12,4,16,4,Full,Low,Near miss
+I0222,Maintenance,Day,9,9,1,16,1,Full,Medium,Near miss
+I0223,Maintenance,Night,9,8,0,12,2,Not used,High,Near miss
+I0224,Warehouse,Night,1,9,1,16,2,Full,High,Near miss
+I0225,Office,Day,6,11,3,4,4,Full,Medium,Near miss
+I0226,Warehouse,Day,21,11,3,2,3,Full,Low,Near miss
+I0227,Office,Day,21,8,0,0,4,Full,Medium,Near miss
+I0228,Office,Night,20,8,0,4,2,Full,Medium,Near miss
+I0229,Production,Day,17,12,4,16,4,Not used,Medium,Near miss
+I0230,Production,Night,25,10,2,2,3,Not used,High,Near miss
+I0231,Production,Day,9,11,3,12,5,Full,High,Near miss
+I0232,Office,Day,16,10,2,4,4,Full,Low,Near miss
+I0233,Office,Night,22,8,0,0,2,Full,High,Near miss
+I0234,Office,Night,16,9,1,0,2,Full,Low,Near miss
+I0235,Office,Night,7,8,0,4,2,Full,Medium,Near miss
+I0236,Production,Night,20,9,1,16,4,Full,Medium,Near miss
+I0237,Warehouse,Night,21,11,3,16,4,Full,High,Near miss
+I0238,Warehouse,Day,4,10,2,2,2,Full,High,Near miss
+I0239,Office,Day,24,8,0,16,2,Full,Medium,Near miss
+I0240,Production,Day,1,11,3,12,2,Full,Medium,Near miss
+I0241,Office,Day,21,8,0,16,2,Full,High,Near miss
+I0242,Office,Night,18,8,0,12,2,Full,High,Near miss
+I0243,Office,Night,0,12,4,2,4,Full,Low,Near miss
+I0244,Production,Night,1,9,1,8,3,Full,Low,Near miss
+I0245,Office,Night,12,10,2,8,3,Partial,Medium,Near miss
+I0246,Maintenance,Day,5,11,3,8,4,Full,Medium,Near miss
+I0247,Production,Day,9,10,2,16,3,Full,Low,Near miss
+I0248,Warehouse,Night,6,12,4,0,4,Full,Medium,Near miss
+I0249,Production,Day,6,8,0,0,1,Partial,High,Near miss
+I0250,Production,Night,14,8,0,12,2,Full,High,Accident
+I0251,Maintenance,Day,23,11,3,4,2,Partial,Low,Near miss
+I0252,Warehouse,Night,9,9,1,0,2,Full,Medium,Near miss
+I0253,Warehouse,Night,17,10,2,0,5,Partial,High,Accident
+I0254,Office,Night,4,9,1,8,3,Full,Medium,Near miss
+I0255,Warehouse,Night,22,8,0,8,3,Not used,Medium,Accident
+I0256,Warehouse,Night,6,9,1,16,3,Full,Medium,Near miss
+I0257,Warehouse,Day,8,10,2,16,3,Full,High,Near miss
+I0258,Warehouse,Night,6,9,1,4,3,Not used,Low,Near miss
+I0259,Production,Night,7,12,4,12,4,Full,Medium,Near miss
+I0260,Office,Night,9,9,1,4,2,Full,Medium,Near miss
+I0261,Office,Night,6,9,1,4,2,Full,Low,Near miss
+I0262,Office,Night,4,8,0,4,3,Full,Medium,Near miss
+I0263,Maintenance,Night,24,10,2,16,3,Full,High,Near miss
+I0264,Office,Day,17,12,4,0,3,Full,High,Accident
+I0265,Production,Day,13,8,0,16,2,Full,Medium,Near miss
+I0266,Office,Night,0,8,0,12,4,Full,Low,Near miss
+I0267,Maintenance,Night,0,11,3,16,3,Not used,Low,Accident
+I0268,Warehouse,Day,6,11,3,12,2,Full,Medium,Near miss
+I0269,Production,Night,12,10,2,12,4,Full,High,Accident
+I0270,Production,Day,12,10,2,8,4,Full,Low,Accident
+I0271,Warehouse,Day,15,10,2,16,3,Partial,Low,Near miss
+I0272,Production,Day,6,12,4,12,3,Full,Low,Near miss
+I0273,Maintenance,Day,5,9,1,0,3,Partial,Medium,Near miss
+I0274,Production,Night,5,11,3,2,4,Full,High,Near miss
+I0275,Maintenance,Night,24,12,4,2,5,Full,Medium,Near miss
+I0276,Production,Night,7,8,0,4,1,Full,Medium,Near miss
+I0277,Maintenance,Day,20,9,1,8,2,Not used,Medium,Near miss
+I0278,Office,Day,24,11,3,4,3,Partial,Medium,Accident
+I0279,Warehouse,Night,22,12,4,2,4,Full,Low,Near miss
+I0280,Maintenance,Night,3,8,0,0,2,Full,Medium,Near miss
+I0281,Office,Day,0,8,0,4,1,Partial,High,Accident
+I0282,Office,Night,24,8,0,16,2,Not used,High,Near miss
+I0283,Warehouse,Night,5,8,0,4,2,Full,Medium,Near miss
+I0284,Office,Day,11,9,1,2,3,Partial,Medium,Near miss
+I0285,Office,Day,4,9,1,0,3,Full,High,Near miss
+I0286,Maintenance,Night,20,11,3,2,4,Full,Medium,Near miss
+I0287,Office,Night,5,10,2,4,3,Full,Medium,Near miss
+I0288,Office,Night,25,10,2,4,5,Full,Medium,Near miss
+I0289,Warehouse,Day,23,10,2,16,3,Partial,Low,Near miss
+I0290,Office,Night,4,12,4,4,5,Full,Medium,Near miss
+I0291,Office,Day,14,11,3,8,2,Not used,High,Near miss
+I0292,Production,Night,22,11,3,12,3,Full,Low,Near miss
+I0293,Maintenance,Day,20,11,3,0,2,Full,High,Near miss
+I0294,Office,Day,0,8,0,4,2,Full,Medium,Near miss
+I0295,Warehouse,Night,11,10,2,8,4,Full,Medium,Accident
+I0296,Production,Night,13,8,0,0,2,Partial,Medium,Near miss
+I0297,Maintenance,Night,25,8,0,12,2,Full,Medium,Near miss
+I0298,Maintenance,Day,25,12,4,0,4,Full,Medium,Accident
+I0299,Warehouse,Day,16,8,0,12,3,Not used,Low,Near miss
+I0300,Warehouse,Day,20,12,4,8,5,Full,Medium,Near miss
+I0301,Office,Night,12,8,0,16,3,Partial,High,Near miss
+I0302,Warehouse,Night,10,8,0,8,3,Full,Medium,Near miss
+I0303,Maintenance,Night,19,10,2,12,4,Full,Low,Near miss
+I0304,Maintenance,Day,21,8,0,4,2,Full,Medium,Near miss
+I0305,Warehouse,Night,13,11,3,2,3,Full,Medium,Near miss
+I0306,Warehouse,Day,15,9,1,2,2,Full,High,Near miss
+I0307,Maintenance,Day,15,8,0,2,3,Full,Medium,Near miss
+I0308,Office,Night,15,8,0,0,1,Full,High,Near miss
+I0309,Production,Night,7,11,3,4,4,Partial,High,Near miss
+I0310,Production,Day,8,11,3,4,4,Full,High,Near miss
+I0311,Office,Day,13,8,0,16,3,Full,High,Near miss
+I0312,Maintenance,Day,14,8,0,2,1,Full,Medium,Near miss
+I0313,Office,Day,19,8,0,2,3,Full,Medium,Near miss
+I0314,Warehouse,Night,22,9,1,4,2,Full,High,Near miss
+I0315,Production,Day,24,10,2,0,5,Full,High,Accident
+I0316,Maintenance,Day,24,12,4,8,4,Full,Medium,Near miss
+I0317,Office,Night,14,8,0,16,3,Full,Medium,Near miss
+I0318,Maintenance,Night,15,9,1,12,2,Full,High,Near miss
+I0319,Office,Night,2,11,3,8,4,Full,Low,Near miss
+I0320,Maintenance,Day,18,10,2,4,4,Partial,High,Accident
+I0321,Office,Day,3,8,0,8,1,Full,High,Near miss
+I0322,Maintenance,Day,8,8,0,16,3,Full,Low,Near miss
+I0323,Warehouse,Day,12,12,4,4,4,Full,Low,Accident
+I0324,Warehouse,Night,2,8,0,12,1,Full,Medium,Accident
+I0325,Maintenance,Day,13,12,4,2,3,Full,High,Accident
+I0326,Maintenance,Night,4,10,2,2,4,Full,Medium,Accident
+I0327,Production,Day,14,9,1,16,3,Not used,Medium,Near miss
+I0328,Warehouse,Day,3,8,0,0,3,Full,Medium,Near miss
+I0329,Maintenance,Day,7,9,1,16,3,Full,Medium,Near miss
+I0330,Production,Night,6,11,3,12,4,Full,Medium,Near miss
+I0331,Production,Day,15,10,2,0,3,Full,High,Accident
+I0332,Maintenance,Night,4,10,2,12,5,Full,Medium,Accident
+I0333,Office,Day,0,11,3,0,4,Not used,High,Accident
+I0334,Maintenance,Night,13,12,4,8,4,Full,Medium,Near miss
+I0335,Maintenance,Day,9,8,0,12,4,Full,Medium,Near miss
+I0336,Production,Night,22,10,2,16,2,Not used,Low,Near miss
+I0337,Office,Day,14,11,3,12,4,Partial,Low,Accident
+I0338,Warehouse,Day,5,10,2,4,3,Full,High,Near miss
+I0339,Warehouse,Night,4,12,4,4,4,Partial,Medium,Near miss
+I0340,Production,Night,22,11,3,16,4,Full,Medium,Near miss
+I0341,Office,Day,11,8,0,4,2,Partial,Low,Near miss
+I0342,Production,Day,0,8,0,0,1,Full,Medium,Near miss
+I0343,Production,Night,7,9,1,2,2,Full,Low,Near miss
+I0344,Production,Day,7,11,3,0,4,Not used,Low,Accident
+I0345,Maintenance,Night,10,8,0,12,2,Full,High,Near miss
+I0346,Warehouse,Night,11,11,3,8,4,Not used,High,Near miss
+I0347,Warehouse,Day,0,10,2,0,3,Partial,High,Near miss
+I0348,Production,Night,23,12,4,4,5,Full,Medium,Near miss
+I0349,Office,Day,4,12,4,4,5,Partial,Medium,Near miss
+I0350,Maintenance,Night,23,8,0,12,4,Full,Low,Near miss
+I0351,Production,Day,13,12,4,2,4,Full,High,Near miss
+I0352,Maintenance,Night,14,9,1,2,4,Full,Low,Near miss
+I0353,Production,Day,3,8,0,8,1,Full,High,Near miss
+I0354,Maintenance,Night,8,8,0,0,3,Full,Medium,Near miss
+I0355,Production,Day,10,8,0,0,1,Full,Low,Near miss
+I0356,Warehouse,Day,12,10,2,12,1,Partial,Low,Near miss
+I0357,Warehouse,Day,0,8,0,2,3,Full,Medium,Near miss
+I0358,Maintenance,Day,0,8,0,2,3,Not used,Medium,Accident
+I0359,Maintenance,Day,1,10,2,0,3,Partial,Medium,Accident
+I0360,Office,Day,11,8,0,2,3,Full,Medium,Near miss
+I0361,Warehouse,Night,15,10,2,12,3,Full,Medium,Near miss
+I0362,Warehouse,Day,12,12,4,4,4,Full,High,Near miss
+I0363,Maintenance,Night,8,8,0,0,2,Partial,High,Accident
+I0364,Office,Night,24,11,3,2,4,Not used,Low,Near miss
+I0365,Maintenance,Day,24,8,0,12,3,Full,High,Near miss
+I0366,Warehouse,Day,18,9,1,16,1,Partial,High,Accident
+I0367,Maintenance,Day,18,8,0,8,2,Full,Low,Near miss
+I0368,Production,Night,0,9,1,12,3,Full,Low,Near miss
+I0369,Maintenance,Day,0,8,0,12,2,Full,Medium,Near miss
+I0370,Production,Night,22,12,4,8,4,Full,Medium,Near miss
+I0371,Warehouse,Night,25,12,4,8,4,Not used,Medium,Near miss
+I0372,Maintenance,Day,21,11,3,2,3,Full,Medium,Near miss
+I0373,Warehouse,Day,22,11,3,8,4,Full,Low,Near miss
+I0374,Warehouse,Day,15,8,0,4,1,Partial,Low,Near miss
+I0375,Warehouse,Day,22,12,4,16,4,Full,Low,Near miss
+I0376,Maintenance,Night,25,8,0,16,2,Full,Medium,Near miss
+I0377,Warehouse,Night,15,10,2,4,3,Full,High,Near miss
+I0378,Warehouse,Day,14,8,0,0,2,Full,Medium,Near miss
+I0379,Production,Night,5,10,2,2,3,Partial,Low,Near miss
+I0380,Office,Day,13,12,4,2,3,Full,Medium,Accident
+I0381,Maintenance,Day,6,10,2,16,1,Full,Medium,Near miss
+I0382,Production,Day,12,11,3,12,3,Partial,Low,Near miss
+I0383,Office,Day,9,12,4,16,3,Full,Low,Near miss
+I0384,Production,Night,3,9,1,8,3,Full,High,Near miss
+I0385,Office,Day,11,10,2,4,3,Full,Low,Near miss
+I0386,Production,Day,24,12,4,16,4,Full,Medium,Near miss
+I0387,Office,Day,17,8,0,8,2,Full,High,Near miss
+I0388,Warehouse,Night,9,8,0,8,2,Not used,Medium,Near miss
+I0389,Warehouse,Day,24,10,2,2,3,Full,Low,Accident
+I0390,Production,Night,6,12,4,2,4,Partial,Low,Near miss
+I0391,Production,Day,12,11,3,8,2,Full,High,Accident
+I0392,Office,Day,13,8,0,2,1,Full,Medium,Near miss
+I0393,Production,Day,18,8,0,4,3,Partial,Low,Near miss
+I0394,Office,Day,5,9,1,8,1,Full,Medium,Near miss
+I0395,Production,Night,10,12,4,2,5,Full,Medium,Near miss
+I0396,Maintenance,Night,8,10,2,16,4,Partial,High,Accident
+I0397,Maintenance,Night,24,9,1,4,3,Full,Medium,Near miss
+I0398,Office,Night,24,11,3,4,3,Partial,Medium,Near miss
+I0399,Maintenance,Night,4,11,3,12,4,Partial,High,Accident
+I0400,Office,Day,11,12,4,2,4,Full,High,Near miss
+I0401,Production,Day,7,9,1,8,2,Partial,Medium,Near miss
+I0402,Warehouse,Night,23,12,4,0,4,Full,Medium,Near miss
+I0403,Warehouse,Day,20,8,0,16,2,Full,High,Near miss
+I0404,Production,Night,4,12,4,2,5,Full,Low,Accident
+I0405,Maintenance,Night,13,10,2,4,3,Full,Medium,Near miss
+I0406,Production,Day,16,12,4,4,4,Full,Medium,Near miss
+I0407,Production,Night,2,9,1,4,2,Full,Medium,Near miss
+I0408,Maintenance,Day,4,11,3,2,2,Partial,High,Near miss
+I0409,Office,Night,21,8,0,16,4,Full,High,Near miss
+I0410,Production,Day,10,12,4,16,4,Full,Medium,Near miss
+I0411,Maintenance,Night,5,12,4,12,5,Full,Low,Near miss
+I0412,Warehouse,Night,20,8,0,2,3,Full,Medium,Near miss
+I0413,Maintenance,Night,8,11,3,4,4,Full,Medium,Near miss
+I0414,Production,Night,6,11,3,0,4,Partial,Medium,Accident
+I0415,Production,Day,4,8,0,4,1,Not used,Medium,Near miss
+I0416,Warehouse,Day,15,9,1,16,3,Not used,Medium,Accident
+I0417,Office,Night,6,8,0,12,3,Partial,Low,Near miss
+I0418,Office,Night,13,10,2,8,3,Full,Medium,Near miss
+I0419,Production,Night,24,11,3,2,4,Partial,Low,Near miss
+I0420,Maintenance,Day,3,10,2,12,3,Full,Low,Near miss
+I0421,Maintenance,Night,14,12,4,12,4,Partial,High,Accident
+I0422,Office,Night,24,8,0,2,2,Not used,High,Near miss
+I0423,Warehouse,Day,23,8,0,2,2,Full,Medium,Near miss
+I0424,Production,Night,20,9,1,12,2,Full,Medium,Near miss
+I0425,Production,Day,1,12,4,0,3,Full,Medium,Near miss
+I0426,Production,Night,13,12,4,0,5,Partial,Low,Near miss
+I0427,Warehouse,Night,3,11,3,16,3,Partial,Medium,Near miss
+I0428,Maintenance,Day,11,12,4,8,3,Full,Low,Near miss
+I0429,Warehouse,Night,10,8,0,0,3,Full,Medium,Near miss
+I0430,Production,Day,23,12,4,0,4,Not used,Medium,Accident
+I0431,Maintenance,Night,14,8,0,0,3,Partial,Medium,Near miss
+I0432,Office,Day,3,8,0,0,1,Partial,Medium,Near miss
+I0433,Maintenance,Night,19,9,1,16,4,Full,Medium,Near miss
+I0434,Maintenance,Night,22,10,2,8,4,Full,High,Accident
+I0435,Production,Day,3,10,2,12,2,Full,Medium,Near miss
+I0436,Production,Day,15,10,2,0,3,Partial,Medium,Accident
+I0437,Maintenance,Day,22,12,4,12,4,Full,High,Near miss
+I0438,Maintenance,Day,13,12,4,16,3,Full,Medium,Near miss
+I0439,Office,Day,17,11,3,0,5,Full,Medium,Near miss
+I0440,Warehouse,Day,24,10,2,4,3,Full,High,Accident
+I0441,Warehouse,Night,12,8,0,0,1,Full,High,Near miss
+I0442,Production,Night,23,12,4,0,5,Full,Medium,Near miss
+I0443,Production,Day,25,11,3,12,2,Full,Medium,Near miss
+I0444,Maintenance,Night,1,8,0,8,1,Full,High,Near miss
+I0445,Maintenance,Night,3,8,0,16,3,Partial,High,Accident
+I0446,Maintenance,Day,1,8,0,8,3,Full,Medium,Near miss
+I0447,Production,Night,19,8,0,2,4,Full,High,Accident
+I0448,Maintenance,Day,24,10,2,0,4,Not used,High,Accident
+I0449,Office,Night,21,11,3,12,5,Full,Low,Near miss
+I0450,Office,Day,22,11,3,2,4,Partial,Low,Near miss
+I0451,Maintenance,Night,13,11,3,16,4,Not used,High,Accident
+I0452,Warehouse,Day,13,11,3,16,3,Partial,Medium,Near miss
+I0453,Maintenance,Day,6,8,0,12,2,Not used,Low,Near miss
+I0454,Warehouse,Night,22,8,0,4,1,Full,Medium,Near miss
+I0455,Office,Night,13,8,0,12,3,Full,Low,Near miss
+I0456,Warehouse,Night,21,9,1,2,4,Partial,Medium,Near miss
+I0457,Production,Night,14,8,0,12,3,Partial,Medium,Near miss
+I0458,Warehouse,Night,22,12,4,0,3,Not used,Medium,Near miss
+I0459,Maintenance,Day,0,12,4,4,4,Partial,Medium,Accident
+I0460,Maintenance,Day,24,12,4,2,5,Full,Low,Near miss
+I0461,Warehouse,Day,23,11,3,0,3,Full,Low,Near miss
+I0462,Maintenance,Day,10,10,2,16,3,Not used,Low,Near miss
+I0463,Production,Night,15,11,3,12,3,Full,Low,Near miss
+I0464,Production,Day,13,11,3,12,4,Full,Medium,Near miss
+I0465,Maintenance,Night,11,9,1,2,4,Full,Medium,Near miss
+I0466,Production,Day,21,9,1,8,2,Full,Medium,Near miss
+I0467,Warehouse,Day,21,9,1,8,4,Full,Medium,Near miss
+I0468,Maintenance,Night,15,8,0,4,2,Partial,Low,Near miss
+I0469,Production,Day,24,11,3,12,4,Partial,High,Near miss
+I0470,Office,Day,6,11,3,16,3,Partial,Medium,Near miss
+I0471,Production,Day,0,10,2,16,3,Full,High,Near miss
+I0472,Warehouse,Night,13,10,2,8,4,Full,Medium,Accident
+I0473,Production,Day,20,12,4,12,5,Full,High,Near miss
+I0474,Production,Night,25,12,4,4,5,Full,Low,Near miss
+I0475,Office,Night,21,8,0,8,3,Partial,High,Near miss
+I0476,Maintenance,Day,9,12,4,16,4,Full,High,Accident
+I0477,Warehouse,Day,1,8,0,12,1,Not used,Medium,Near miss
+I0478,Maintenance,Day,13,12,4,12,3,Full,Low,Near miss
+I0479,Maintenance,Day,3,8,0,16,2,Partial,High,Near miss
+I0480,Office,Day,9,12,4,0,2,Full,Low,Near miss
+I0481,Maintenance,Night,4,12,4,16,4,Full,Low,Near miss
+I0482,Maintenance,Night,22,11,3,2,5,Full,Medium,Near miss
+I0483,Office,Day,0,9,1,2,3,Full,Low,Near miss
+I0484,Maintenance,Night,14,10,2,4,2,Partial,Medium,Accident
+I0485,Production,Night,4,11,3,2,4,Full,Low,Accident
+I0486,Production,Night,24,11,3,2,5,Not used,Medium,Accident
+I0487,Office,Day,11,10,2,2,4,Partial,Low,Near miss
+I0488,Production,Night,11,11,3,0,3,Partial,High,Near miss
+I0489,Warehouse,Day,14,8,0,2,1,Partial,Low,Near miss
+I0490,Maintenance,Day,7,10,2,2,2,Full,Medium,Accident
+I0491,Warehouse,Night,12,10,2,8,4,Full,Low,Near miss
+I0492,Maintenance,Night,18,11,3,12,4,Full,Medium,Near miss
+I0493,Production,Night,12,8,0,12,1,Full,High,Near miss
+I0494,Production,Day,14,8,0,2,3,Full,Medium,Near miss
+I0495,Warehouse,Day,11,11,3,16,4,Full,Medium,Near miss
+I0496,Office,Night,6,11,3,2,3,Full,Medium,Near miss
+I0497,Warehouse,Day,4,12,4,12,5,Full,Low,Near miss
+I0498,Office,Day,23,12,4,16,4,Partial,High,Accident
+I0499,Office,Night,5,8,0,8,1,Partial,Low,Near miss
+I0500,Maintenance,Day,23,12,4,4,3,Not used,Medium,Accident
