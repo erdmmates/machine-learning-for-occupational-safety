@@ -16,9 +16,9 @@ isteyen öğrenciler ve araştırmacılar için hazırlanmıştır.
 
 | No | Konu | YouTube | Python Kodları | Google Colab |
 |---|---|---|---|---|
-| 1 | Logistic Regression | [İzle](https://youtu.be/52n6QT2BloE) | [Notebook](01_ISG_Logistic_Regression.ipynb) | [Open in Colab](https://colab.research.google.com/github/erdmmates/machine-learning-for-occupational-safety/blob/main/01_ISG_Logistic_Regression.ipynb) |
-| 2 | Random Forest | [İzle](https://youtu.be/NBUct8ShU54) | [Notebook](02_ISG_Random_Forest.ipynb) | [Open in Colab](https://colab.research.google.com/github/erdmmates/machine-learning-for-occupational-safety/blob/main/02_ISG_Random_Forest.ipynb) |
-| 3 | Model Comparison | [İzle](https://youtu.be/zA29U-d1pEU) | [Notebook](03_ISG_Model_Karsilastirma.ipynb) | [Open in Colab](https://colab.research.google.com/github/erdmmates/machine-learning-for-occupational-safety/blob/main/03_ISG_Model_Karsilastirma.ipynb) |
+| 1 | Logistic Regression | [İzle](https://youtu.be/Iwq_Xp_T8Aw) | [Notebook](01_ISG_Logistic_Regression.ipynb) | [Open in Colab](https://colab.research.google.com/github/erdmmates/machine-learning-for-occupational-safety/blob/main/01_ISG_Logistic_Regression.ipynb) |
+| 2 | Random Forest | [İzle](https://youtu.be/g2LU9FUlgak) | [Notebook](02_ISG_Random_Forest.ipynb) | [Open in Colab](https://colab.research.google.com/github/erdmmates/machine-learning-for-occupational-safety/blob/main/02_ISG_Random_Forest.ipynb) |
+| 3 | Model Comparison | [İzle](https://youtu.be/Pr-kIIA6dBM) | [Notebook](03_ISG_Model_Karsilastirma.ipynb) | [Open in Colab](https://colab.research.google.com/github/erdmmates/machine-learning-for-occupational-safety/blob/main/03_ISG_Model_Karsilastirma.ipynb) |
 
 ## Dataset | Veri Seti
 
